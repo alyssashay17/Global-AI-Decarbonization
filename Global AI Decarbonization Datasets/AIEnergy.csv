@@ -1,0 +1,207 @@
+﻿model,total_gpu_energy,energy_score,type
+distil-whisper/distil-large-v2,0.021521125,4,asr
+distil-whisper/distil-medium.en,0.016971399,5,asr
+distil-whisper/distil-small.en,0.015568577,5,asr
+openai/whisper-base,0.016545973,5,asr
+openai/whisper-tiny,0.013442129,5,asr
+openai/whisper-large-v3,0.086679066,1,asr
+openai/whisper-small,0.029965155,4,asr
+openai/whisper-medium,0.061421628,2,asr
+facebook/s2t-small-librispeech-asr,0.017201768,5,asr
+facebook/hubert-large-ls960-ft,0.001615015,5,asr
+facebook/mms-1b-all,0.004284855,5,asr
+facebook/wav2vec2-base-960h,0.000619699,5,asr
+asapp/sew-d-base-plus-400k-ft-ls100h,0.001536815,5,asr
+Salesforce/blip2-flan-t5-xxl,0.179930966,1,image captioning
+Salesforce/blip-image-captioning-large,0.048511441,5,image captioning
+Salesforce/blip-image-captioning-base,0.04711837,5,image captioning
+Salesforce/blip2-opt-2.7b,0.101335529,3,image captioning
+Salesforce/blip2-flan-t5-xl,0.102152107,3,image captioning
+Salesforce/blip2-opt-6.7b,0.174957802,1,image captioning
+microsoft/git-large-coco,0.170319617,1,image captioning
+microsoft/git-base,0.074705602,4,image captioning
+sashakunitsyn/vlrm-blip2-opt-2.7b,0.103347386,3,image captioning
+google/pix2struct-base,0.04574709,5,image captioning
+deepmind/vision-perceiver-conv,0.002641366,1,image classification
+microsoft/beit-base-patch16-224,0.000741506,5,image classification
+microsoft/resnet-50,0.000390429,5,image classification
+microsoft/swin-base-patch4-window12-384,0.001530817,3,image classification
+microsoft/resnet-18,0.000299115,5,image classification
+microsoft/swinv2-large-patch4-window12-192-22k,0.001290521,3,image classification
+microsoft/swinv2-large-patch4-window12-192-22k,0.001386088,3,image classification
+microsoft/swinv2-tiny-patch4-window8-256,0.000767775,4,image classification
+microsoft/swinv2-tiny-patch4-window16-256,0.000848117,4,image classification
+microsoft/beit-base-patch16-224-pt22k-ft22k,0.000778986,4,image classification
+apple/mobilevit-small,0.000512055,5,image classification
+WinKawaks/vit-tiny-patch16-224,0.000384751,5,image classification
+facebook/convnext-base-384-22k-1k,0.001115214,4,image classification
+facebook/convnext-tiny-224,0.000450754,5,image classification
+facebook/convnext-large-224,0.000973011,4,image classification
+nvidia/mit-b5,0.002487931,1,image classification
+google/efficientnet-b7,0.001849984,2,image classification
+google/vit-base-patch32-384,0.000758995,5,image classification
+google/vit-base-patch16-384,0.000991464,4,image classification
+google/vit-large-patch32-384,0.001163123,4,image classification
+google/mobilenet_v2_1.0_224,0.000406468,5,image classification
+google/vit-base-patch16-224,0.000582595,5,image classification
+google/bit-50,0.000831744,4,image classification
+Mitsua/mitsua-diffusion-one,0.186811914,5,image generation
+gsdf/Counterfeit-V2.5,0.187366386,5,image generation
+stabilityai/sd-turbo,0.189864946,5,image generation
+stabilityai/stable-cascade,1.214355539,2,image generation
+stabilityai/stable-diffusion-2-1,0.534466733,4,image generation
+stabilityai/sdxl-turbo,0.385568798,5,image generation
+stabilityai/stable-diffusion-xl-base-1.0,1.639845472,1,image generation
+dreamlike-art/dreamlike-photoreal-2.0,0.581331892,4,image generation
+prompthero/openjourney-v4,0.203367331,5,image generation
+prompthero/openjourney,0.196880224,5,image generation
+SimianLuo/LCM_Dreamshaper_v7,0.322044411,5,image generation
+Yntec/epiCPhotoGasm,0.586574491,4,image generation
+microsoft/conditional-detr-resnet-50,0.002144589,5,object detection
+facebook/detr-resnet-50-dc5,0.003291817,4,object detection
+facebook/detr-resnet-50-dc5,0.003278611,4,object detection
+facebook/detr-resnet-101,0.002531398,4,object detection
+hustvl/yolos-tiny,0.001004166,5,object detection
+hustvl/yolos-small,0.003281148,4,object detection
+hustvl/yolos-base,0.007980927,1,object detection
+distilbert/distilbert-base-cased-distilled-squad,0.000239971,5,question answering
+csarron/mobilebert-uncased-squad-v2,0.000936525,5,question answering
+Intel/dynamic_tinybert,0.000208572,5,question answering
+Falconsai/question_answering_v2,0.00022546,5,question answering
+allenai/longformer-large-4096-finetuned-triviaqa,0.003970963,5,question answering
+mrm8488/longformer-base-4096-finetuned-squadv2,0.001792351,5,question answering
+mrm8488/bert-tiny-finetuned-squadv2,5.54E-05,5,question answering
+deepset/deberta-v3-large-squad2,0.001876685,5,question answering
+deepset/minilm-uncased-squad2,0.000252815,5,question answering
+deepset/bert-large-uncased-whole-word-masking-squad2,0.001047537,5,question answering
+deepset/deberta-v3-base-squad2,0.000812482,5,question answering
+deepset/electra-base-squad2,0.000468621,5,question answering
+timpal0l/mdeberta-v3-base-squad2,0.00085768,5,question answering
+google-t5/t5-large,0.072278456,3,question answering
+google-t5/t5-11b,0.178130109,1,question answering
+google-t5/t5-3b,0.087697858,3,question answering
+google-t5/t5-base,0.03436275,5,question answering
+google-t5/t5-small,0.020635069,5,question answering
+Qwen/Qwen3-0.6B,0.54699,5,reasoning
+tencent/Hunyuan-1.8B-Instruct,1.47896,5,reasoning
+openai/gpt-oss-120b medium,6.5863,2,reasoning
+openai/gpt-oss-120b low,5.31293,2,reasoning
+openai/gpt-oss-120b high,8.50362,1,reasoning
+microsoft/Phi-4-reasoning-plus,9.46161,2,reasoning
+openai/gpt-oss-20b medium,4.12211,5,reasoning
+openai/gpt-oss-20b low,1.13559,5,reasoning
+openai/gpt-oss-20b high,5.51201,4,reasoning
+Qwen/Qwen3-235B-A22B,0.30053,5,reasoning
+Qwen/Qwen3-30B-A3B,11.13006,3,reasoning
+LGAI-EXAONE/EXAONE-4.0-32B,18.99236,1,reasoning
+deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,4.78983,3,reasoning
+HuggingFaceTB/SmolLM3-3B,12.79122,1,reasoning
+google/gemma-3-4b-pt,11.81118,1,reasoning
+deepseek-ai/DeepSeek-R1-Distill-Llama-70B,7.62653,1,reasoning
+Qwen/Qwen3-Next-80B-A3B-Instruct,0.26673,5,reasoning
+Qwen/Qwen3-Next-80B-A3B-Thinking,0.27667,5,reasoning
+mixedbread-ai/mxbai-embed-large-v1,0.0005904,5,sentence similarity
+thenlper/gte-base,0.000245417,5,sentence similarity
+thenlper/gte-large,0.000594633,5,sentence similarity
+BAAI/bge-base-en-v1.5,0.000250457,5,sentence similarity
+BAAI/bge-small-en-v1.5,0.000193928,5,sentence similarity
+Salesforce/SFR-Embedding-Mistral,0.005220944,1,sentence similarity
+intfloat/e5-large-v2,0.000602341,5,sentence similarity
+intfloat/e5-base-v2,0.00025328,5,sentence similarity
+intfloat/multilingual-e5-large-instruct,0.000721829,5,sentence similarity
+GritLM/GritLM-7B,0.005025232,1,sentence similarity
+izhx/udever-bloom-3b,0.002152738,3,sentence similarity
+izhx/udever-bloom-7b1,0.004704201,1,sentence similarity
+izhx/udever-bloom-1b1,0.000968773,5,sentence similarity
+WhereIsAI/UAE-Large-V1,0.000600639,5,sentence similarity
+llmrails/ember-v1,0.000576077,5,sentence similarity
+nomic-ai/nomic-embed-text-v1,0.000380462,5,sentence similarity
+avsolatorio/GIST-Embedding-v0,0.000258269,5,sentence similarity
+avsolatorio/GIST-large-Embedding-v0,0.000577657,5,sentence similarity
+avsolatorio/GIST-all-MiniLM-L6-v2,0.000106329,5,sentence similarity
+pszemraj/led-large-book-summary,0.004288572,5,summary
+facebook/bart-large-cnn,0.002039253,5,summary
+KipperDev/bart_summarizer_model,0.000784852,5,summary
+google/bigbird-pegasus-large-arxiv,0.003523812,5,summary
+sshleifer/distilbart-cnn-12-6,0.001481002,5,summary
+sshleifer/distilbart-xsum-12-1,0.001049138,5,summary
+google-t5/t5-large,0.008676504,4,summary
+google-t5/t5-11b,0.034807171,1,summary
+google-t5/t5-3b,0.013240065,4,summary
+google-t5/t5-base,0.004230194,5,summary
+google-t5/t5-small,0.002266265,5,summary
+nlptown/bert-base-multilingual-uncased-sentiment,0.000356581,5,text classification
+bhadresh-savani/electra-base-emotion,0.000252137,5,text classification
+distilbert/distilbert-base-uncased-finetuned-sst-2-english,0.000217736,5,text classification
+michelecafagna26/gpt2-medium-finetuned-sst2-sentiment,0.000801512,5,text classification
+lxyuan/distilbert-base-multilingual-cased-sentiments-student,0.000221417,5,text classification
+mnoukhov/gpt2-imdb-sentiment-classifier,0.000318768,5,text classification
+lvwerra/distilbert-imdb,0.000216022,5,text classification
+Cheng98/bert-large-sst2,0.000918014,5,text classification
+google-t5/t5-large,0.007919763,4,text classification
+google-t5/t5-11b,0.027787079,1,text classification
+google-t5/t5-3b,0.011680516,3,text classification
+google-t5/t5-base,0.004126364,5,text classification
+google-t5/t5-small,0.002216067,5,text classification
+berkeley-nest/Starling-LM-7B-alpha,0.019011,2,text generation
+distilbert/distilgpt2,0.001313,5,text generation
+Salesforce/xLAM-7b-r,0.01917,2,text generation
+openai-community/gpt2,0.002146,5,text generation
+openai-community/gpt2-xl,0.008921,4,text generation
+openai-community/gpt2-medium,0.003956,5,text generation
+openai-community/gpt2-large,0.006121,5,text generation
+openai-community/openai-gpt,0.002704,5,text generation
+microsoft/phi-1,0.006393,5,text generation
+microsoft/phi-1_5,0.00629,5,text generation
+microsoft/phi-2,0.009864,4,text generation
+microsoft/phi-4,0.028741,1,text generation
+CohereForAI/aya-23-8B,0.017817,2,text generation
+allenai/OLMo-1.7-7B-hf,0.016831,3,text generation
+allenai/OLMo-1B-hf,0.005594,5,text generation
+facebook/opt-2.7b,0.00806,4,text generation
+facebook/opt-125m,0.001944,5,text generation
+mistralai/Mistral-7B-v0.1,0.01913,2,text generation
+mistralai/Ministral-8B-Instruct-2410,0.020875,2,text generation
+tiiuae/falcon-7b,0.015875,3,text generation
+meta-llama/Meta-Llama-3-8B,0.017333,3,text generation
+meta-llama/Llama-2-7b-hf,0.016441,3,text generation
+meta-llama/Meta-Llama-3.1-8B,0.017376,3,text generation
+meta-llama/Llama-2-13b-hf,0.026102,1,text generation
+HuggingFaceTB/SmolLM2-1.7B-Instruct,0.007708,4,text generation
+HuggingFaceTB/SmolLM-1.7B,0.007645,4,text generation
+HuggingFaceTB/SmolLM-135M,0.00728,4,text generation
+HuggingFaceTB/SmolLM-360M,0.008095,4,text generation
+google/gemma-2b,0.00868,4,text generation
+google/gemma-7b,0.0189,2,text generation
+google/gemma-2-2b-it,0.018639,2,text generation
+01-ai/Yi-1.5-9B,0.023001,2,text generation
+mistralai/Mixtral-8x7B-v0.1,0.61539,1,text generation
+Qwen/QwQ-32B-Preview,0.054556,5,text generation
+01-ai/Yi-1.5-34B,0.056079,5,text generation
+CohereForAI/c4ai-command-r-plus,3.426382,1,text generation
+crm-sf/TextBase-70B,1.721556,5,text generation
+meta-llama/Meta-Llama-3-70B,1.719656,5,text generation
+meta-llama/Llama-2-70b-hf,1.648505,5,text generation
+Qwen/Qwen2.5-72B-Instruct,1.869553,5,text generation
+google/gemma-3-4b-pt,0.0343867,4,text generation
+google/gemma-3-270m,0.00929,5,text generation
+Qwen/Qwen3-0.6B,0.01183,5,text generation
+tencent/Hunyuan-1.8B-Instruct,0.0042,5,text generation
+mistralai/Mistral-Nemo-Instruct-2407,0.02319,4,text generation
+Qwen/Qwen2.5-Coder-14B,0.02712,4,text generation
+microsoft/Phi-4-reasoning-plus,0.01842,5,text generation
+google/gemma-3-1b-pt,0.01233,5,text generation
+ibm-granite/granite-4.0-micro,0.01663,5,text generation
+HuggingFaceTB/SmolLM3-3B,0.01835,5,text generation
+ibm-granite/*granite-4.0-h-tiny,0.08182,1,text generation
+swiss-ai/Apertus-8B-Instruct-2509,0.02174,4,text generation
+google/gemma-3-27b-pt,0.05041,2,text generation
+Qwen/Qwen3-30B-A3B,0.03738,5,text generation
+LGAI-EXAONE/EXAONE-4.0-32B,0.05448,1,text generation
+zai-org/GLM-4.5-Air,0.22055,5,text generation
+Qwen/Qwen3-235B-A22B,0.30581,4,text generation
+deepseek-ai/DeepSeek-R1-Distill-Qwen-32B,0.03664,5,text generation
+zai-org/GLM-4.5,1.22542,1,text generation
+zai-org/GLM-4.6,1.27355,1,text generation
+swiss-ai/Apertus-70B-Instruct-2509,0.69752,3,text generation
+deepseek-ai/DeepSeek-R1-Distill-Llama-70B,0.04953,5,text generation
